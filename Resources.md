@@ -2,6 +2,7 @@
 * [MITx Working Papers](http://odl.mit.edu/mitx-working-papers/)
 * [Harvard Working Papers](http://harvardx.harvard.edu/harvardx-insights)
 * [Possibly Related?: MOOCviz 2.0](http://groups.csail.mit.edu/EVO-DesignOpt/groupWebSite/uploads/Site/prestonThompson.pdf)
+* [Visualizing Patterns of Student Engagement](http://www.coffr.in/uploads/1/3/6/2/13620293/lak2014.pdf)
 
 ## Datasets:
 * [Harvard / MITx MOOCs dataset](http://thedata.harvard.edu/dvn/dv/mxhx/faces/study/StudyPage.xhtml?globalId=doi:10.7910/DVN/26147&studyListingIndex=0_c7e78759d0cea9ab9374a79e8624)
