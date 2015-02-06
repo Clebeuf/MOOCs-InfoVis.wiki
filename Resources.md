@@ -9,3 +9,4 @@
 * [MITx Insights](http://odl.mit.edu/insights/)
 * [Harvard Insights](http://harvardx.harvard.edu/harvardx-insights)
 * [D3.js Reference Videos](https://www.youtube.com/watch?v=Hk74IFZMrZY&list=PLHfLBrRzKS4q4cU4ewZ2Q1pnJZ2WiKAPq)
+* [O'Reilly D3 Tutorial](http://www.oreilly.com/pub/e/2952?cmp=af-strata--webcast_cj_11628361_6754088)
