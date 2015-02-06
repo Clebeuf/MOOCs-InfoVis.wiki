@@ -8,3 +8,4 @@
 ## Other References:
 * [MITx Insights](http://odl.mit.edu/insights/)
 * [Harvard Insights](http://harvardx.harvard.edu/harvardx-insights)
+* [D3.js Reference Videos](https://www.youtube.com/watch?v=Hk74IFZMrZY&list=PLHfLBrRzKS4q4cU4ewZ2Q1pnJZ2WiKAPq)
