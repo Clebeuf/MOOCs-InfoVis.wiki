@@ -1,0 +1,10 @@
+## Related Papers:
+* [MITx Working Papers](http://odl.mit.edu/mitx-working-papers/)
+* [Harvard Working Papers](http://odl.mit.edu/mitx-working-papers/)
+
+## Datasets:
+* [Harvard / MITx MOOCs dataset](http://thedata.harvard.edu/dvn/dv/mxhx/faces/study/StudyPage.xhtml?globalId=doi:10.7910/DVN/26147&studyListingIndex=0_c7e78759d0cea9ab9374a79e8624)
+
+## Other References:
+* [MITx Insights](http://odl.mit.edu/insights/)
+* [Harvard Insights](http://harvardx.harvard.edu/harvardx-insights)
